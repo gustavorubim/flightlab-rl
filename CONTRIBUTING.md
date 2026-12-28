@@ -4,7 +4,7 @@ Thanks for helping improve this project. Keep changes reviewable: open a focused
 
 ## Development
 
-Use Python 3.13, as declared in [pyproject.toml](pyproject.toml). Follow [Quick Start](README.md#quick-start) and install the dev extras: `python -m pip install -e '.[dev]'`. Optional RL and simulator extras are not required by the headless quality gate.
+Use Python 3.13, as declared in [pyproject.toml](pyproject.toml). Follow [Quick Start](README.md#quick-start) and install the dev extras: `python -m pip install -e '.[dev]' 'matplotlib>=3.10.0'` (the artifact tests exercise plotting). The full Stable-Baselines3 and JSBSim extras are not required by the headless quality gate.
 
 ## Before submitting a pull request
 

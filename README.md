@@ -48,7 +48,7 @@ The screenshots below were extracted from the current generated rollout videos i
 ```bash
 uv venv
 source .venv/bin/activate
-uv pip install -e '.[dev]'
+uv pip install -e '.[dev]' 'matplotlib>=3.10.0'
 ```
 
 Install extras as needed:

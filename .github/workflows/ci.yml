@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Install headless development dependencies
-        run: python -m pip install -e '.[dev]'
+      - name: Install headless development and plotting dependencies
+        run: python -m pip install -e '.[dev]' 'matplotlib>=3.10.0'
       - name: Test and enforce repository coverage floor
         run: python -m pytest
